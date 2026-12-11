@@ -15,9 +15,9 @@ let isMouseMoving = false;
 let mouseMoveTimeout;
 let time = 0;
 
-// Primary colors for tech theme
-const PRIMARY_BLUE = 0x1E88E5;
-const ACCENT_BLUE = 0x4FC3F7;
+// Primary colors for charcoal + teal + amber theme
+const PRIMARY_BLUE = 0x0F9F8A;
+const ACCENT_BLUE = 0x4FD1B8;
 
 // Store original positions
 let originalPositions = [];
@@ -93,11 +93,11 @@ function createParticles() {
         // Store original position
         originalPositions.push({ x, y, z });
 
-        // Blue gradient colors
+        // Teal / mint particle colors
         const colorMix = Math.random();
-        colors[i] = colorMix < 0.5 ? 0.12 : 0.31;
-        colors[i + 1] = colorMix < 0.5 ? 0.53 : 0.76;
-        colors[i + 2] = colorMix < 0.5 ? 0.90 : 0.97;
+        colors[i] = colorMix < 0.5 ? 0.06 : 0.31;
+        colors[i + 1] = colorMix < 0.5 ? 0.62 : 0.82;
+        colors[i + 2] = colorMix < 0.5 ? 0.54 : 0.72;
         
         originalColors.push({
             r: colors[i],

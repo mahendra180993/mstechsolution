@@ -330,7 +330,7 @@ function initFloatingButtons() {
                 <span class="floating-btn-text hidden group-hover:inline-block whitespace-nowrap font-medium text-sm order-1">WhatsApp</span>
             </a>
             <a href="tel:${phoneNumber}" target="_blank" rel="noopener noreferrer" 
-               class="floating-btn floating-btn-phone group flex items-center justify-end gap-3 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] hover:from-[#1976D2] hover:to-[#29B6F6] text-white px-4 py-3 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 relative">
+               class="floating-btn floating-btn-phone group flex items-center justify-end gap-3 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white px-4 py-3 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 relative">
                 <svg class="w-6 h-6 flex-shrink-0 order-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>

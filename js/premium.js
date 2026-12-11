@@ -21,18 +21,25 @@ function initNavbarGlass() {
     const navbar = document.getElementById('navbar');
     if (!navbar) return;
     const onScroll = () => {
-        if ((window.scrollY || 0) > 50) {
-            navbar.style.backdropFilter = 'blur(14px)';
-            navbar.style.backgroundColor = 'rgba(10, 26, 47, 0.84)';
-            navbar.style.borderBottom = '1px solid rgba(79, 195, 247, 0.22)';
-        } else {
-            navbar.style.backdropFilter = 'blur(10px)';
-            navbar.style.backgroundColor = 'rgba(10, 26, 47, 0.95)';
-            navbar.style.borderBottom = '1px solid rgba(30, 136, 229, 0.2)';
-        }
+        navbar.classList.toggle('is-scrolled', (window.scrollY || 0) > 40);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
+}
+
+function initSmoothAnchors() {
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+            const id = link.getAttribute('href');
+            if (!id || id === '#') return;
+            const target = document.querySelector(id);
+            if (!target) return;
+            e.preventDefault();
+            const offset = (document.getElementById('navbar')?.offsetHeight || 80) + 8;
+            const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+            window.scrollTo({ top, behavior: 'smooth' });
+        });
+    });
 }
 
 function initCustomCursor() {
@@ -66,58 +73,71 @@ function initTypingEffect() {
     const el = document.getElementById('hero-typing');
     const live = document.getElementById('hero-typing-text');
     if (!el || !live) return;
+    if (el.dataset.typingReady === '1') return;
+    el.dataset.typingReady = '1';
 
-    const full = (el.dataset.text || '').trim();
-    if (!full) return;
+    const phrases = (el.dataset.phrases || el.dataset.text || '')
+        .split('|')
+        .map((s) => s.trim())
+        .filter(Boolean);
+
+    const fallback = 'Enterprise-grade software, web development, digital transformation, and corporate printing services that scale with your business';
+    const list = phrases.length ? phrases : [fallback];
 
     if (reducedMotion()) {
-        live.textContent = full;
+        live.textContent = list[0];
         return;
     }
 
-    live.textContent = full;
-    const reservedHeight = el.offsetHeight;
+    // Reserve height from longest phrase to avoid layout jump
+    let tallest = 0;
+    list.forEach((phrase) => {
+        live.textContent = phrase;
+        tallest = Math.max(tallest, el.offsetHeight);
+    });
     live.textContent = '';
-    if (reservedHeight > 0) {
-        el.style.minHeight = `${reservedHeight}px`;
-    }
+    if (tallest > 0) el.style.minHeight = `${tallest}px`;
 
-    let i = 0;
+    let phraseIndex = 0;
+    let charIndex = 0;
     let deleting = false;
     let timer = null;
 
-    const write = (txt) => {
-        live.textContent = txt;
-    };
+    const TYPE_MS = 42;
+    const DELETE_MS = 22;
+    const HOLD_MS = 1800;
+    const GAP_MS = 350;
 
-    const loop = () => {
+    const tick = () => {
+        const current = list[phraseIndex];
         if (!deleting) {
-            i += 1;
-            write(full.slice(0, i));
-            if (i >= full.length) {
+            charIndex += 1;
+            live.textContent = current.slice(0, charIndex);
+            if (charIndex >= current.length) {
                 deleting = true;
-                timer = setTimeout(loop, 1400);
+                timer = setTimeout(tick, HOLD_MS);
                 return;
             }
-            timer = setTimeout(loop, 34);
+            timer = setTimeout(tick, TYPE_MS);
             return;
         }
-        i -= 1;
-        write(full.slice(0, Math.max(0, i)));
-        if (i <= 0) {
+
+        charIndex -= 1;
+        live.textContent = current.slice(0, Math.max(0, charIndex));
+        if (charIndex <= 0) {
             deleting = false;
-            timer = setTimeout(loop, 400);
+            phraseIndex = (phraseIndex + 1) % list.length;
+            timer = setTimeout(tick, GAP_MS);
             return;
         }
-        timer = setTimeout(loop, 18);
+        timer = setTimeout(tick, DELETE_MS);
     };
 
-    write('');
-    loop();
+    tick();
 
     window.stopHeroTyping = () => {
         if (timer) clearTimeout(timer);
-        write(full);
+        live.textContent = list[0];
     };
 }
 
@@ -168,7 +188,7 @@ function initParticles() {
                 const d = Math.sqrt(dx * dx + dy * dy);
                 if (d > maxDist) continue;
                 const t = 1 - d / maxDist;
-                ctx.strokeStyle = `rgba(79,195,247,${0.11 * t})`;
+                ctx.strokeStyle = `rgba(79,209,184,${0.11 * t})`;
                 ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
             }
         }
@@ -242,7 +262,7 @@ function initParallaxBlobs() {
 
 function initAOS() {
     if (!window.AOS) return;
-    window.AOS.init({ once: true, duration: 700, offset: 50, disable: reducedMotion() });
+    window.AOS.init({ once: true, duration: 820, offset: 60, easing: 'ease-out-cubic', disable: reducedMotion() });
     if (window.AOS.refresh) window.AOS.refresh();
 }
 
@@ -405,6 +425,7 @@ function initGSAP() {
 function init() {
     initScrollProgress();
     initNavbarGlass();
+    initSmoothAnchors();
     initCustomCursor();
     if (!document.getElementById('loader')) {
         setTimeout(initTypingEffect, 900);

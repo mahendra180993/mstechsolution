@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags -->
-    <title>Corporate IT & Software Services Company in Hyderabad | MSTech</title>
-    <meta name="description" content="MSTech Solution is a corporate IT, software, and printing services company in Hyderabad offering enterprise software, web development, digital transformation, and Corporate & School Printing Services.">
-    <meta name="keywords" content="corporate IT services company, software development company in Hyderabad, enterprise software solutions provider, web development company in Kukatpally, digital transformation services India, custom software development company, IT Consulting Services Hyderabad, Corporate software solutions provider, Corporate & School Printing Services, corporate printing services, school printing services">
+    <title>ID Card Maker Software, School RPA & Custom Apps | MS Tech Solution India</title>
+    <meta name="description" content="MS Tech Solution offers Bulk ID Cards Linking (online + offline Windows .exe), MSIDBuilder Android APK, MS Bulk Photo Crop AI for Windows, custom apps, websites, and Corporate & School Printing Services across India.">
+    <meta name="keywords" content="ID maker software, ID card maker software, ID builder software, ID creating software, offline ID card software, photo cropping software for ID cards, school ID card software, school RPA software, school automation software, custom software development India, custom mobile apps, custom web applications, website development company India, Corporate & School Printing Services, ID card printing, software company Hyderabad, Kukatpally IT services, pan India IT solutions">
+    <meta name="geo.region" content="IN-TG">
+    <meta name="geo.placename" content="Hyderabad, India">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     
     <!-- Canonical Tag -->
     <link rel="canonical" href="https://mstechsolution.in/" />
@@ -15,16 +18,17 @@
     <!-- Open Graph Meta Tags -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://mstechsolution.in/" />
-    <meta property="og:title" content="Corporate IT & Software Services Company in Hyderabad | MSTech" />
-    <meta property="og:description" content="MSTech Solution is a corporate IT, software, and printing services company in Hyderabad offering enterprise software, web development, digital transformation, and Corporate & School Printing Services." />
+    <meta property="og:title" content="ID Card Maker Software, School RPA & Custom Apps | MS Tech Solution" />
+    <meta property="og:description" content="Online & offline ID software: Bulk ID Cards Linking, MSIDBuilder APK, Photo Crop AI for Windows, plus websites, apps, and printing across India." />
     <meta property="og:image" content="https://mstechsolution.in/imgs/full-logo.png" />
     <meta property="og:site_name" content="MS Tech Solution" />
+    <meta property="og:locale" content="en_IN" />
     
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://mstechsolution.in/" />
-    <meta name="twitter:title" content="Corporate IT & Software Services Company in Hyderabad | MSTech" />
-    <meta name="twitter:description" content="MSTech Solution is a corporate IT, software, and printing services company in Hyderabad offering enterprise software, web development, digital transformation, and Corporate & School Printing Services." />
+    <meta name="twitter:title" content="ID Card Maker Software, School RPA & Custom Apps | MS Tech Solution" />
+    <meta name="twitter:description" content="Online & offline ID software: Bulk ID Cards Linking, MSIDBuilder APK, Photo Crop AI for Windows, plus websites, apps, and printing across India." />
     <meta name="twitter:image" content="https://mstechsolution.in/imgs/full-logo.png" />
     
     <!-- Google Search Console Verification -->
@@ -61,52 +65,13 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Three.js -->
+    <!-- Three.js (hero effects) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    
+
     <!-- Shared CSS -->
     <link rel="stylesheet" href="css/shared.css">
-    
-    <!-- Loader Styles -->
-    <style>
-        /* FULL SCREEN LOADER */
-        #loader {
-            position: fixed;
-            inset: 0;
-            background: radial-gradient(circle at center, #060816 0%, #000000 70%);
-            z-index: 99999;
-            overflow: hidden;
-            transition: opacity 0.8s ease, visibility 0.8s ease;
-        }
-
-        #loader.hide {
-            opacity: 0;
-            visibility: hidden;
-        }
-
-        #loader .loader-spinner {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: 180px;
-            height: 180px;
-            margin-top: -90px;
-            margin-left: -90px;
-            pointer-events: none;
-        }
-
-        /* Hide main content initially */
-        #main-content {
-            opacity: 0;
-            transition: opacity 0.5s ease;
-        }
-
-        #main-content.show {
-            opacity: 1;
-        }
-    </style>
     
     <!-- Tailwind Config for Brand Colors -->
     <script>
@@ -114,15 +79,18 @@
             theme: {
                 extend: {
                     colors: {
-                        'primary-blue': '#1E88E5',
-                        'accent-blue': '#4FC3F7',
-                        'dark-navy': '#0A1A2F',
-                        'text-white': '#F5F9FF',
-                        'text-gray': '#B0BEC5',
+                        'primary-blue': '#0F9F8A',
+                        'brand-teal': '#0F9F8A',
+                        'brand-amber': '#E8A54C',
+                        'accent-blue': '#4FD1B8',
+                        'brand-mint': '#4FD1B8',
+                        'dark-navy': '#121614',
+                        'text-white': '#F4F7F5',
+                        'text-gray': '#C5D0CA',
                     },
                     fontFamily: {
-                        'heading': ['Orbitron', 'sans-serif'],
-                        'body': ['Inter', 'Poppins', 'sans-serif'],
+                        'heading': ['Inter', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif'],
                     }
                 }
             }
@@ -133,12 +101,27 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "MSTech Solution",
+      "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
+      "name": "MS Tech Solution",
+      "alternateName": ["MSTech Solution", "MS Tech Solutions"],
       "url": "https://mstechsolution.in/",
       "logo": "https://mstechsolution.in/imgs/full-logo.png",
-      "description": "Corporate IT, software, and printing services company in Hyderabad delivering enterprise software, web development, digital transformation, and Corporate & School Printing Services.",
-      "areaServed": "India",
+      "image": "https://mstechsolution.in/imgs/full-logo.png",
+      "description": "Online and offline ID software including Bulk ID Cards Linking, MSIDBuilder Android APK, MS Bulk Photo Crop AI for Windows, custom apps, websites, and Corporate & School Printing Services across India.",
+      "telephone": "+919440462222",
+      "email": "info@mstechsolution.in",
+      "priceRange": "$$",
+      "areaServed": [
+        { "@type": "Country", "name": "India" },
+        { "@type": "City", "name": "Hyderabad" },
+        { "@type": "City", "name": "Bengaluru" },
+        { "@type": "City", "name": "Chennai" },
+        { "@type": "City", "name": "Mumbai" },
+        { "@type": "City", "name": "Delhi" },
+        { "@type": "City", "name": "Pune" },
+        { "@type": "City", "name": "Vijayawada" },
+        { "@type": "City", "name": "Visakhapatnam" }
+      ],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Kukatpally",
@@ -146,25 +129,41 @@
         "addressCountry": "IN"
       },
       "knowsAbout": [
-        "Enterprise Software Development",
-        "Web Development",
-        "Digital Transformation",
-        "IT Consulting",
-        "Custom Software Solutions",
+        "Bulk ID Cards Linking Software",
+        "Online ID Maker idmaker.mstechsolution.in",
+        "MSIDBuilder Android APK",
+        "MS Bulk Photo Crop AI Tool",
+        "Offline Windows ID Software",
+        "ID Maker Software",
+        "School RPA Software",
+        "Custom Software Development",
+        "Custom Mobile Apps",
+        "Website Development",
         "Corporate & School Printing Services",
-        "ID Card Printing",
-        "Custom T-Shirt Printing"
+        "ID Card Printing"
       ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "MS Tech Solution Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Bulk ID Cards Linking Software (Online & Offline)", "url": "https://mstechsolution.in/projects" } },
+          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "MSIDBuilder Offline ID Maker APK", "url": "https://mstechsolution.in/projects" } },
+          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "MS Bulk Photo Crop AI Tool", "url": "https://mstechsolution.in/projects" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Apps, Applications & Websites", "url": "https://mstechsolution.in/services" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corporate & School Printing and ID Cards", "url": "https://mstechsolution.in/services#printing-services" } }
+        ]
+      },
       "sameAs": [
         "https://www.facebook.com/mstechsol",
         "https://www.instagram.com/mstech_solution/",
         "https://x.com/MstechhSolution",
-        "https://www.linkedin.com/company/ms-tech-solutions/"
+        "https://www.linkedin.com/company/ms-tech-solutions/",
+        "https://idmaker.mstechsolution.in/"
       ]
     }
     </script>
 </head>
-<body class="bg-[#0A1A2F] text-[#F5F9FF] antialiased font-body">
+<body class="bg-[#121614] text-[#F4F7F5] antialiased font-body" data-page="home">
     <!-- Google AdSense: Auto ads init (right after body) -->
     <script src="js/ads-config.js"></script>
     <script src="js/ads-auto.js"></script>
@@ -178,19 +177,11 @@
     <div id="cursor-glow" class="cursor-glow"></div>
     <div id="cursor-dot" class="cursor-dot"></div>
 
-    <!-- LOADER -->
-    <div id="loader">
-        <div id="loader-spinner" class="loader-spinner"></div>
-    </div>
-    
-    <!-- MAIN CONTENT -->
-    <div id="main-content">
-    
     <!-- Navigation -->
     <div id="navbar-container"></div>
     
     <!-- Hero Section -->
-    <section id="hero" class="relative w-full min-h-screen flex items-center justify-center bg-gradient-to-br from-[#0A1A2F] via-[#0F1F3A] to-[#0A1A2F] pt-20 md:pt-24 pb-16 md:pb-20 overflow-hidden">
+    <section id="hero" class="relative w-full min-h-screen flex items-center justify-center bg-gradient-to-br from-[#121614] via-[#1C2320] to-[#121614] pt-20 md:pt-24 pb-16 md:pb-20 overflow-hidden">
         <div class="blob blob-a float-el" data-parallax-speed="0.08"></div>
         <div class="blob blob-b float-el" data-parallax-speed="0.14"></div>
         <canvas id="particles-canvas" class="absolute inset-0 w-full h-full z-0 pointer-events-none"></canvas>
@@ -201,75 +192,76 @@
             <source src="https://res.cloudinary.com/dc1g3ataq/video/upload/v1770271568/mobile_v_ocljjj.mp4" type="video/mp4">
         </video>
         <canvas id="hero-canvas" class="hidden"></canvas>
-        <div class="absolute inset-0 bg-gradient-to-b from-[#0A1A2F]/60 via-transparent to-[#0A1A2F]/60 z-[1] pointer-events-none"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-[#121614]/60 via-transparent to-[#121614]/60 z-[1] pointer-events-none"></div>
         <div class="relative z-[2] flex flex-col items-center justify-center min-h-[calc(100svh-5rem)] text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto py-8 md:py-12 gsap-hero w-full box-border">
             <div class="hero-animate mb-4 sm:mb-6 w-full flex justify-center">
-                <span class="inline-block px-3 py-1.5 sm:px-4 sm:py-2 bg-[#1E88E5]/20 border border-[#1E88E5]/50 rounded-full text-[#4FC3F7] text-xs sm:text-sm font-medium backdrop-blur-sm">
-                    Corporate IT, Software & Printing Services
+                <span class="inline-block px-3 py-1.5 sm:px-4 sm:py-2 bg-[#0F9F8A]/20 border border-[#0F9F8A]/50 rounded-full text-[#4FD1B8] text-xs sm:text-sm font-medium backdrop-blur-sm">
+                    Online &amp; Offline ID Software · Photo Crop AI · Printing
                 </span>
             </div>
-            <h1 class="hero-animate hero-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-heading font-bold mb-6 text-[#F5F9FF] w-full max-w-4xl mx-auto">
-                <span class="hero-headline-line block">Transform Your Business with</span>
-                <span class="hero-headline-accent block mt-2 sm:mt-3 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent">Cutting-Edge Technology</span>
+            <h1 class="hero-animate hero-headline font-heading font-bold mb-5 sm:mb-6 text-[#F4F7F5] w-full max-w-5xl mx-auto">
+                <span class="hero-headline-line">Transform Your Business with</span>
+                <span class="hero-headline-accent bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Cutting-Edge Technology</span>
             </h1>
-            <p id="hero-typing" class="hero-animate hero-typing text-base sm:text-lg md:text-xl lg:text-2xl text-[#B0BEC5] mb-8 sm:mb-10 max-w-3xl mx-auto font-light leading-relaxed w-full"
-               data-text="Enterprise-grade software, web development, digital transformation, and corporate printing services that scale with your business">
+            <p id="hero-typing" class="hero-animate hero-typing text-base sm:text-lg md:text-xl lg:text-2xl text-[#C5D0CA] mb-8 sm:mb-10 max-w-3xl mx-auto font-medium leading-relaxed w-full"
+               data-phrases="Bulk ID cards — online & offline|MSIDBuilder Android ID maker APK|MS Bulk Photo Crop AI (Windows)|Custom websites, apps & printing|Serving schools & offices across India"
+               data-text="Bulk ID cards — online & offline">
                 <span id="hero-typing-text" class="hero-typing-text"></span><span class="typing-cursor" aria-hidden="true"></span>
             </p>
             <div class="hero-animate flex flex-col sm:flex-row gap-3 sm:gap-4 md:gap-6 justify-center items-center w-full">
-                <a href="/contact" class="group px-6 py-3 sm:px-8 sm:py-4 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] hover:from-[#1976D2] hover:to-[#29B6F6] text-white text-sm sm:text-base font-semibold rounded-lg shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/50 transform hover:scale-105 transition-all duration-300 relative overflow-hidden btn-lift tilt-card">
+                <a href="/projects" class="group px-6 py-3 sm:px-8 sm:py-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white text-sm sm:text-base font-semibold rounded-lg shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/50 transform hover:scale-105 transition-all duration-300 relative overflow-hidden btn-lift tilt-card">
                     <span class="orbit-ring spin-slow"></span>
                     <span class="orbit-ring spin-reverse"></span>
-                    <span class="relative z-10">Get Started Today</span>
-                    <div class="absolute inset-0 bg-gradient-to-r from-[#4FC3F7] to-[#1E88E5] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <span class="relative z-10">View Our Software</span>
+                    <div class="absolute inset-0 bg-gradient-to-r from-[#E8A54C] to-[#0F9F8A] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </a>
-                <a href="/services" class="px-6 py-3 sm:px-8 sm:py-4 bg-[#0A1A2F]/60 backdrop-blur-md hover:bg-[#0A1A2F]/80 text-[#F5F9FF] text-sm sm:text-base font-semibold rounded-lg border-2 border-[#1E88E5]/50 hover:border-[#4FC3F7] hover:shadow-lg hover:shadow-[#1E88E5]/30 transform hover:scale-105 transition-all duration-300 btn-lift tilt-card">
-                    Explore Services
+                <a href="/contact" class="px-6 py-3 sm:px-8 sm:py-4 bg-[#121614]/60 backdrop-blur-md hover:bg-[#121614]/80 text-[#F4F7F5] text-sm sm:text-base font-semibold rounded-lg border-2 border-[#0F9F8A]/50 hover:border-[#4FD1B8] hover:shadow-lg hover:shadow-[#0F9F8A]/30 transform hover:scale-105 transition-all duration-300 btn-lift tilt-card">
+                    Get Started Today
                 </a>
             </div>
         </div>
         <!-- Scroll Indicator -->
         <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-[3] animate-bounce hidden sm:block">
-            <svg class="w-6 h-6 text-[#4FC3F7]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg class="w-6 h-6 text-[#4FD1B8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
             </svg>
         </div>
     </section>
     
     <!-- Stats Section -->
-    <section id="stats" class="py-20 md:py-28 bg-gradient-to-b from-[#0A1A2F] to-[#0F1F3A] border-t border-[#1E88E5]/20">
+    <section id="stats" class="py-20 md:py-28 bg-gradient-to-b from-[#121614] to-[#1C2320] border-t border-[#0F9F8A]/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
                 <div class="text-center fade-in group stat-card" data-aos="zoom-in">
                     <div class="relative inline-block mb-4">
-                        <div class="absolute inset-0 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] rounded-lg blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
-                        <div class="relative bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-lg p-6 w-full max-w-xs min-w-0 mx-auto">
+                        <div class="absolute inset-0 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] rounded-lg blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
+                        <div class="relative bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-lg p-6 w-full max-w-xs min-w-0 mx-auto">
                             <div class="flex items-center justify-center gap-2 mb-2">
-                                <div class="text-5xl md:text-6xl font-heading font-bold counter bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent" data-target="20">0</div>
-                                <span class="text-2xl md:text-3xl font-medium text-[#4FC3F7]">+</span>
+                                <div class="text-5xl md:text-6xl font-heading font-bold counter bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent" data-target="20">0</div>
+                                <span class="text-2xl md:text-3xl font-medium text-[#4FD1B8]">+</span>
                             </div>
-                            <div class="text-lg md:text-xl mt-2 text-[#B0BEC5] font-medium">Happy Clients</div>
+                            <div class="text-lg md:text-xl mt-2 text-[#C5D0CA] font-medium">Happy Clients</div>
                         </div>
                     </div>
                 </div>
                 <div class="text-center fade-in group stat-card" data-aos="zoom-in" data-aos-delay="80">
                     <div class="relative inline-block mb-4">
-                        <div class="absolute inset-0 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] rounded-lg blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
-                        <div class="relative bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-lg p-6 w-full max-w-xs min-w-0 mx-auto">
+                        <div class="absolute inset-0 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] rounded-lg blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
+                        <div class="relative bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-lg p-6 w-full max-w-xs min-w-0 mx-auto">
                             <div class="flex items-center justify-center gap-2 mb-2">
-                                <div class="text-5xl md:text-6xl font-heading font-bold counter bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent" data-target="40">0</div>
-                                <span class="text-2xl md:text-3xl font-medium text-[#4FC3F7]">+</span>
+                                <div class="text-5xl md:text-6xl font-heading font-bold counter bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent" data-target="40">0</div>
+                                <span class="text-2xl md:text-3xl font-medium text-[#4FD1B8]">+</span>
                             </div>
-                            <div class="text-lg md:text-xl mt-2 text-[#B0BEC5] font-medium">Projects Done</div>
+                            <div class="text-lg md:text-xl mt-2 text-[#C5D0CA] font-medium">Projects Done</div>
                         </div>
                     </div>
                 </div>
                 <div class="text-center fade-in group stat-card" data-aos="zoom-in" data-aos-delay="160">
                     <div class="relative inline-block mb-4">
-                        <div class="absolute inset-0 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] rounded-lg blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
-                        <div class="relative bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-lg p-6 w-full max-w-xs min-w-0 mx-auto">
-                            <div class="text-5xl md:text-6xl font-heading font-bold mb-2 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent">24/7</div>
-                            <div class="text-lg md:text-xl mt-2 text-[#B0BEC5] font-medium">Support Available</div>
+                        <div class="absolute inset-0 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] rounded-lg blur-xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
+                        <div class="relative bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-lg p-6 w-full max-w-xs min-w-0 mx-auto">
+                            <div class="text-5xl md:text-6xl font-heading font-bold mb-2 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">24/7</div>
+                            <div class="text-lg md:text-xl mt-2 text-[#C5D0CA] font-medium">Support Available</div>
                         </div>
                     </div>
                 </div>
@@ -283,38 +275,38 @@
     </div>
     
     <!-- About Preview Section -->
-    <section id="about-preview" class="py-20 md:py-32 bg-gradient-to-b from-[#0F1F3A] to-[#0A1A2F] border-t border-[#1E88E5]/20">
+    <section id="about-preview" class="py-20 md:py-32 bg-gradient-to-b from-[#1C2320] to-[#121614] border-t border-[#0F9F8A]/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div class="fade-in" data-aos="fade-right">
-                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent">About MS Tech Solution</h2>
-                    <p class="text-lg text-[#B0BEC5] mb-4 leading-relaxed font-body">
-                        We are a leading corporate IT, software, and printing services company specializing in enterprise-grade solutions, web development, digital transformation, and Corporate & School Printing Services. Based in Kukatpally, Hyderabad, we combine cutting-edge technology with business expertise to drive innovation.
+                    <h2 class="text-4xl md:text-5xl font-heading font-bold mb-6 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">About MS Tech Solution</h2>
+                    <p class="text-lg text-[#C5D0CA] mb-4 leading-relaxed font-body">
+                        We build online and offline ID solutions — Bulk ID Cards Linking (web + Windows .exe), MSIDBuilder Android APK, and MS Bulk Photo Crop AI for Windows — plus school RPA, custom apps, websites, and Corporate & School Printing Services. Based in Kukatpally, Hyderabad, we serve schools and offices across India.
                     </p>
-                    <p class="text-lg text-[#B0BEC5] mb-6 leading-relaxed font-body">
-                        Our commitment is to deliver scalable, secure, and high-performance software solutions along with reliable printing support for offices, schools, and institutions. We provide 24/7 support and ensure your technology and branding needs grow with your business.
+                    <p class="text-lg text-[#C5D0CA] mb-6 leading-relaxed font-body">
+                        Choose online access at idmaker.mstechsolution.in or download offline installers for Windows and Android. We also deliver websites, apps, and print support with 24/7 help so your institution grows with confidence.
                     </p>
-                    <a href="/about" class="inline-block px-6 py-3 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] hover:from-[#1976D2] hover:to-[#29B6F6] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#1E88E5]/50 transform hover:scale-105 transition-all duration-300">
+                    <a href="/about" class="inline-block px-6 py-3 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#0F9F8A]/50 transform hover:scale-105 transition-all duration-300">
                         Learn More →
                     </a>
                 </div>
                 
                 <div class="grid grid-cols-2 gap-4 fade-in" data-aos="fade-up">
-                    <div class="bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-xl p-6 text-center hover:border-[#4FC3F7] hover:shadow-lg hover:shadow-[#1E88E5]/20 transition-all duration-300">
-                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent mb-2">20+</div>
-                        <div class="text-[#B0BEC5] font-medium">Clients</div>
+                    <div class="bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-xl p-6 text-center hover:border-[#4FD1B8] hover:shadow-lg hover:shadow-[#0F9F8A]/20 transition-all duration-300">
+                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent mb-2">20+</div>
+                        <div class="text-[#C5D0CA] font-medium">Clients</div>
                     </div>
-                    <div class="bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-xl p-6 text-center hover:border-[#4FC3F7] hover:shadow-lg hover:shadow-[#1E88E5]/20 transition-all duration-300">
-                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent mb-2">40+</div>
-                        <div class="text-[#B0BEC5] font-medium">Projects</div>
+                    <div class="bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-xl p-6 text-center hover:border-[#4FD1B8] hover:shadow-lg hover:shadow-[#0F9F8A]/20 transition-all duration-300">
+                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent mb-2">40+</div>
+                        <div class="text-[#C5D0CA] font-medium">Projects</div>
                     </div>
-                    <div class="bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-xl p-6 text-center hover:border-[#4FC3F7] hover:shadow-lg hover:shadow-[#1E88E5]/20 transition-all duration-300">
-                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent mb-2">24/7</div>
-                        <div class="text-[#B0BEC5] font-medium">Support</div>
+                    <div class="bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-xl p-6 text-center hover:border-[#4FD1B8] hover:shadow-lg hover:shadow-[#0F9F8A]/20 transition-all duration-300">
+                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent mb-2">24/7</div>
+                        <div class="text-[#C5D0CA] font-medium">Support</div>
                     </div>
-                    <div class="bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-xl p-6 text-center hover:border-[#4FC3F7] hover:shadow-lg hover:shadow-[#1E88E5]/20 transition-all duration-300">
-                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent mb-2">100%</div>
-                        <div class="text-[#B0BEC5] font-medium">Satisfaction</div>
+                    <div class="bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-xl p-6 text-center hover:border-[#4FD1B8] hover:shadow-lg hover:shadow-[#0F9F8A]/20 transition-all duration-300">
+                        <div class="text-4xl font-heading font-bold bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent mb-2">100%</div>
+                        <div class="text-[#C5D0CA] font-medium">Satisfaction</div>
                     </div>
                 </div>
             </div>
@@ -322,12 +314,12 @@
     </section>
     
     <!-- Services Preview Section -->
-    <section id="services-preview" class="py-20 md:py-32 bg-gradient-to-b from-[#0A1A2F] to-[#0F1F3A] border-t border-[#1E88E5]/20">
+    <section id="services-preview" class="py-20 md:py-32 bg-gradient-to-b from-[#121614] to-[#1C2320] border-t border-[#0F9F8A]/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16 fade-in" data-aos="fade-up">
-                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent">Our Services</h2>
-                <p class="text-lg text-[#B0BEC5] max-w-2xl mx-auto font-body">
-                    Enterprise-grade solutions designed to accelerate your business growth
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Our Services</h2>
+                <p class="text-lg text-[#C5D0CA] max-w-2xl mx-auto font-body">
+                    Websites, apps, and ready ID software products — online web tools and offline installers
                 </p>
             </div>
             
@@ -335,14 +327,14 @@
                 <div class="swiper-wrapper">
                 <!-- Service Card 1 -->
                 <div class="swiper-slide">
-                <div class="group bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up">
-                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#1E88E5]/20 to-[#4FC3F7]/20 border border-[#1E88E5]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FC3F7] group-hover:bg-gradient-to-br group-hover:from-[#1E88E5]/30 group-hover:to-[#4FC3F7]/30 transition-all">
-                        <svg class="w-7 h-7 text-[#4FC3F7] group-hover:text-[#1E88E5] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="group bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up">
+                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#0F9F8A]/20 to-[#4FD1B8]/20 border border-[#0F9F8A]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FD1B8] group-hover:bg-gradient-to-br group-hover:from-[#0F9F8A]/30 group-hover:to-[#4FD1B8]/30 transition-all">
+                        <svg class="w-7 h-7 text-[#4FD1B8] group-hover:text-[#0F9F8A] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
                         </svg>
                     </div>
-                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Website Designing</h3>
-                    <p class="text-[#B0BEC5] leading-relaxed text-sm md:text-base font-body">
+                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Website Designing</h3>
+                    <p class="text-[#C5D0CA] leading-relaxed text-sm md:text-base font-body">
                         Modern, responsive website designs that captivate your audience and drive conversions with cutting-edge UI/UX.
                     </p>
                 </div>
@@ -350,14 +342,14 @@
                 
                 <!-- Service Card 2 -->
                 <div class="swiper-slide">
-                <div class="group bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up" data-aos-delay="80">
-                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#1E88E5]/20 to-[#4FC3F7]/20 border border-[#1E88E5]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FC3F7] group-hover:bg-gradient-to-br group-hover:from-[#1E88E5]/30 group-hover:to-[#4FC3F7]/30 transition-all">
-                        <svg class="w-7 h-7 text-[#4FC3F7] group-hover:text-[#1E88E5] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="group bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up" data-aos-delay="80">
+                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#0F9F8A]/20 to-[#4FD1B8]/20 border border-[#0F9F8A]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FD1B8] group-hover:bg-gradient-to-br group-hover:from-[#0F9F8A]/30 group-hover:to-[#4FD1B8]/30 transition-all">
+                        <svg class="w-7 h-7 text-[#4FD1B8] group-hover:text-[#0F9F8A] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
                         </svg>
                     </div>
-                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Web Development</h3>
-                    <p class="text-[#B0BEC5] leading-relaxed text-sm md:text-base font-body">
+                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Web Development</h3>
+                    <p class="text-[#C5D0CA] leading-relaxed text-sm md:text-base font-body">
                         Scalable, high-performance web applications built with modern frameworks and enterprise best practices.
                     </p>
                 </div>
@@ -365,15 +357,43 @@
                 
                 <!-- Service Card 3 -->
                 <div class="swiper-slide">
-                <div class="group bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up" data-aos-delay="160">
-                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#1E88E5]/20 to-[#4FC3F7]/20 border border-[#1E88E5]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FC3F7] group-hover:bg-gradient-to-br group-hover:from-[#1E88E5]/30 group-hover:to-[#4FC3F7]/30 transition-all">
-                        <svg class="w-7 h-7 text-[#4FC3F7] group-hover:text-[#1E88E5] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="group bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up" data-aos-delay="160">
+                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#0F9F8A]/20 to-[#4FD1B8]/20 border border-[#0F9F8A]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FD1B8] group-hover:bg-gradient-to-br group-hover:from-[#0F9F8A]/30 group-hover:to-[#4FD1B8]/30 transition-all">
+                        <svg class="w-7 h-7 text-[#4FD1B8] group-hover:text-[#0F9F8A] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
                         </svg>
                     </div>
-                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Digital Marketing</h3>
-                    <p class="text-[#B0BEC5] leading-relaxed text-sm md:text-base font-body">
+                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Digital Marketing</h3>
+                    <p class="text-[#C5D0CA] leading-relaxed text-sm md:text-base font-body">
                         Data-driven digital marketing strategies to maximize your online presence and ROI.
+                    </p>
+                </div>
+                </div>
+
+                <div class="swiper-slide">
+                <div class="group bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#0F9F8A]/20 to-[#4FD1B8]/20 border border-[#0F9F8A]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FD1B8] group-hover:bg-gradient-to-br group-hover:from-[#0F9F8A]/30 group-hover:to-[#4FD1B8]/30 transition-all">
+                        <svg class="w-7 h-7 text-[#4FD1B8] group-hover:text-[#0F9F8A] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">ID Maker & Bulk ID Linking</h3>
+                    <p class="text-[#C5D0CA] leading-relaxed text-sm md:text-base font-body">
+                        Online web ID maker plus offline Windows .exe — Excel data, photo linking, templates, and bulk ID generation.
+                    </p>
+                </div>
+                </div>
+
+                <div class="swiper-slide">
+                <div class="group bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300 fade-in service-card tilt-card h-full" data-aos="fade-up" data-aos-delay="240">
+                    <div class="relative w-14 h-14 bg-gradient-to-br from-[#0F9F8A]/20 to-[#4FD1B8]/20 border border-[#0F9F8A]/50 rounded-xl flex items-center justify-center mb-4 group-hover:border-[#4FD1B8] group-hover:bg-gradient-to-br group-hover:from-[#0F9F8A]/30 group-hover:to-[#4FD1B8]/30 transition-all">
+                        <svg class="w-7 h-7 text-[#4FD1B8] group-hover:text-[#0F9F8A] transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl md:text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Photo Crop AI & MSIDBuilder</h3>
+                    <p class="text-[#C5D0CA] leading-relaxed text-sm md:text-base font-body">
+                        MS Bulk Photo Crop AI for Windows and MSIDBuilder Android APK for offline ID creating on tablets and mobiles.
                     </p>
                 </div>
                 </div>
@@ -381,9 +401,59 @@
                 <div class="swiper-pagination !relative !bottom-0 mt-4"></div>
             </div>
             
-            <div class="text-center mt-10 relative z-20" data-aos="fade-up">
-                <a href="/services" class="inline-block px-8 py-4 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] hover:from-[#1976D2] hover:to-[#29B6F6] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#1E88E5]/50 transform hover:scale-105 transition-all duration-300 btn-lift">
+            <div class="text-center mt-10 relative z-20 flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up">
+                <a href="/projects" class="inline-block px-8 py-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#0F9F8A]/50 transform hover:scale-105 transition-all duration-300 btn-lift">
+                    View Software Projects →
+                </a>
+                <a href="/services" class="inline-block px-8 py-4 border border-[#0F9F8A]/40 text-[#F4F7F5] font-semibold rounded-lg hover:border-[#4FD1B8] transition-all duration-300">
                     View All Services →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Software Products -->
+    <section id="software-products" class="py-20 md:py-32 bg-gradient-to-b from-[#1C2320] to-[#121614] border-t border-[#0F9F8A]/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Our Software Products</h2>
+                <p class="text-lg text-[#C5D0CA] max-w-3xl mx-auto font-body">
+                    Ready-to-use online and offline tools for schools and offices — open details, plans, and downloads on the Projects page.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <a href="/projects" class="group block bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden hover:border-[#4FD1B8] hover:shadow-xl hover:shadow-[#0F9F8A]/20 transition-all duration-300" data-aos="fade-up">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="imgs/bulk-id-cards-linking-flyer.jpg" alt="Bulk ID Cards Linking Software" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <p class="text-[#4FD1B8] text-xs font-semibold mb-2">Online Web + Offline Windows .exe</p>
+                        <h3 class="text-xl font-heading font-bold text-[#F4F7F5] mb-2">Bulk ID Cards Linking</h3>
+                        <p class="text-[#C5D0CA] text-sm leading-relaxed mb-4">Excel + photos + templates. Online at idmaker.mstechsolution.in or offline .exe for Windows 8+.</p>
+                        <span class="text-[#E8A54C] text-sm font-semibold">View Online / Offline →</span>
+                    </div>
+                </a>
+                <a href="/projects" class="group block bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden hover:border-[#4FD1B8] hover:shadow-xl hover:shadow-[#0F9F8A]/20 transition-all duration-300" data-aos="fade-up" data-aos-delay="80">
+                    <div class="aspect-video overflow-hidden bg-[#0E1210] flex items-center justify-center">
+                        <img src="imgs/msidbuilder-icon.jpg" alt="MSIDBuilder Offline ID Maker" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <p class="text-[#4FD1B8] text-xs font-semibold mb-2">Android APK · Tablets &amp; Mobiles</p>
+                        <h3 class="text-xl font-heading font-bold text-[#F4F7F5] mb-2">MSIDBuilder</h3>
+                        <p class="text-[#C5D0CA] text-sm leading-relaxed mb-4">100% offline ID card builder for Android — templates, coordinates, bulk generate, print-ready PDF/JPG.</p>
+                        <span class="text-[#E8A54C] text-sm font-semibold">View Details &amp; APK →</span>
+                    </div>
+                </a>
+                <a href="/projects" class="group block bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden hover:border-[#4FD1B8] hover:shadow-xl hover:shadow-[#0F9F8A]/20 transition-all duration-300" data-aos="fade-up" data-aos-delay="160">
+                    <div class="aspect-video overflow-hidden">
+                        <img src="imgs/ms-bulk-photo-crop-flyer.jpg" alt="MS Bulk Photo Crop AI Tool" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <p class="text-[#4FD1B8] text-xs font-semibold mb-2">Windows .exe · Offline Photo Crop</p>
+                        <h3 class="text-xl font-heading font-bold text-[#F4F7F5] mb-2">MS Bulk Photo Crop AI</h3>
+                        <p class="text-[#C5D0CA] text-sm leading-relaxed mb-4">Professional ID photo cropping — bulk crop, multiple shapes, brightness control, high-quality output.</p>
+                        <span class="text-[#E8A54C] text-sm font-semibold">View Plans &amp; Download →</span>
+                    </div>
                 </a>
             </div>
         </div>
@@ -395,18 +465,18 @@
     </div>
     
     <!-- Corporate & School Printing Services -->
-    <section id="printing-services" class="py-20 md:py-32 bg-gradient-to-b from-[#0F1F3A] to-[#0A1A2F] border-t border-[#1E88E5]/20">
+    <section id="printing-services" class="py-20 md:py-32 bg-gradient-to-b from-[#1C2320] to-[#121614] border-t border-[#0F9F8A]/20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] bg-clip-text text-transparent">Corporate & School Printing Services</h2>
-                <p class="text-lg text-[#B0BEC5] max-w-3xl mx-auto font-body">
-                    We provide all types of printing services for corporate offices and schools, including ID cards, customized T-shirts, diaries, paper printing, visiting cards, letterheads, envelopes, and more.
+                <h2 class="text-4xl md:text-5xl font-heading font-bold mb-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Corporate & School Printing Services</h2>
+                <p class="text-lg text-[#C5D0CA] max-w-3xl mx-auto font-body">
+                    ID card printing for schools and offices, plus customized T-shirts, diaries, paper printing, visiting cards, letterheads, and envelopes — supported by our ID maker software and photo cropping tools for faster ID creating.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- ID Cards -->
-                <div class="printing-card service-card tilt-card bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up">
+                <div class="printing-card service-card tilt-card bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up">
                     <div class="h-48 overflow-hidden relative">
                         <div class="swiper printing-swiper h-full">
                             <div class="swiper-wrapper">
@@ -418,9 +488,9 @@
                         </div>
                     </div>
                     <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">ID Cards</h3>
-                        <p class="text-[#B0BEC5] leading-relaxed mb-4">Professional ID card printing for schools, colleges, and corporate offices with photo, barcode/QR, and durable lamination options.</p>
-                        <ul class="space-y-2 text-sm text-[#B0BEC5]">
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">ID Cards & ID Making</h3>
+                        <p class="text-[#C5D0CA] leading-relaxed mb-4">Professional ID card printing with ID maker workflows — photo crop, barcode/QR, and durable lamination for schools, colleges, and corporate offices across India.</p>
+                        <ul class="space-y-2 text-sm text-[#C5D0CA]">
                             <li>Student & employee ID cards</li>
                             <li>PVC / laminated cards</li>
                             <li>Bulk orders for institutions</li>
@@ -429,7 +499,7 @@
                 </div>
 
                 <!-- T-Shirt Printing -->
-                <div class="printing-card service-card tilt-card bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300 fade-in" data-aos="fade-up" data-aos-delay="80">
+                <div class="printing-card service-card tilt-card bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300 fade-in" data-aos="fade-up" data-aos-delay="80">
                     <div class="h-48 overflow-hidden relative">
                         <div class="swiper printing-swiper tshirt-swiper h-full">
                             <div class="swiper-wrapper">
@@ -443,9 +513,9 @@
                         </div>
                     </div>
                     <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">T-Shirt Printing (Customized)</h3>
-                        <p class="text-[#B0BEC5] leading-relaxed mb-4">Customized T-shirt printing for events, uniforms, sports teams, and corporate branding with high-quality prints and fabric options.</p>
-                        <ul class="space-y-2 text-sm text-[#B0BEC5]">
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">T-Shirt Printing (Customized)</h3>
+                        <p class="text-[#C5D0CA] leading-relaxed mb-4">Customized T-shirt printing for events, uniforms, sports teams, and corporate branding with high-quality prints and fabric options.</p>
+                        <ul class="space-y-2 text-sm text-[#C5D0CA]">
                             <li>Logo & name customization</li>
                             <li>Bulk school / office orders</li>
                             <li>Multiple colors & sizes</li>
@@ -454,7 +524,7 @@
                 </div>
 
                 <!-- Customized Diaries -->
-                <div class="printing-card service-card tilt-card bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="160">
+                <div class="printing-card service-card tilt-card bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="160">
                     <div class="h-48 overflow-hidden relative">
                         <div class="swiper printing-swiper h-full">
                             <div class="swiper-wrapper">
@@ -466,9 +536,9 @@
                         </div>
                     </div>
                     <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Customized Diaries</h3>
-                        <p class="text-[#B0BEC5] leading-relaxed mb-4">Branded diaries and notebooks for schools and corporate gifting with logo printing, cover customization, and premium finishes.</p>
-                        <ul class="space-y-2 text-sm text-[#B0BEC5]">
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Customized Diaries</h3>
+                        <p class="text-[#C5D0CA] leading-relaxed mb-4">Branded diaries and notebooks for schools and corporate gifting with logo printing, cover customization, and premium finishes.</p>
+                        <ul class="space-y-2 text-sm text-[#C5D0CA]">
                             <li>School & office diaries</li>
                             <li>Cover logo emboss/print</li>
                             <li>Annual planner formats</li>
@@ -477,7 +547,7 @@
                 </div>
 
                 <!-- Paper Printing -->
-                <div class="printing-card service-card tilt-card bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up">
+                <div class="printing-card service-card tilt-card bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up">
                     <div class="h-48 overflow-hidden relative">
                         <div class="swiper printing-swiper h-full">
                             <div class="swiper-wrapper">
@@ -489,9 +559,9 @@
                         </div>
                     </div>
                     <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Paper Printing</h3>
-                        <p class="text-[#B0BEC5] leading-relaxed mb-4">High-quality paper printing for brochures, flyers, certificates, reports, and institutional stationery requirements.</p>
-                        <ul class="space-y-2 text-sm text-[#B0BEC5]">
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Paper Printing</h3>
+                        <p class="text-[#C5D0CA] leading-relaxed mb-4">High-quality paper printing for brochures, flyers, certificates, reports, and institutional stationery requirements.</p>
+                        <ul class="space-y-2 text-sm text-[#C5D0CA]">
                             <li>Flyers, brochures & posters</li>
                             <li>Certificates & forms</li>
                             <li>Color & bulk printing</li>
@@ -500,7 +570,7 @@
                 </div>
 
                 <!-- Visiting Cards -->
-                <div class="printing-card service-card tilt-card bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="80">
+                <div class="printing-card service-card tilt-card bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="80">
                     <div class="h-48 overflow-hidden relative">
                         <div class="swiper printing-swiper h-full">
                             <div class="swiper-wrapper">
@@ -512,9 +582,9 @@
                         </div>
                     </div>
                     <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Visiting Cards</h3>
-                        <p class="text-[#B0BEC5] leading-relaxed mb-4">Premium visiting card printing with matte, gloss, and textured finishes for professionals and businesses.</p>
-                        <ul class="space-y-2 text-sm text-[#B0BEC5]">
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Visiting Cards</h3>
+                        <p class="text-[#C5D0CA] leading-relaxed mb-4">Premium visiting card printing with matte, gloss, and textured finishes for professionals and businesses.</p>
+                        <ul class="space-y-2 text-sm text-[#C5D0CA]">
                             <li>Single & double side prints</li>
                             <li>Custom shapes & finishes</li>
                             <li>Fast turnaround for bulk orders</li>
@@ -523,7 +593,7 @@
                 </div>
 
                 <!-- Letterheads & Envelopes -->
-                <div class="printing-card service-card tilt-card bg-[#0A1A2F]/60 backdrop-blur-sm border border-[#1E88E5]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#1E88E5]/30 hover:border-[#4FC3F7] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="160">
+                <div class="printing-card service-card tilt-card bg-[#121614]/60 backdrop-blur-sm border border-[#0F9F8A]/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-[#0F9F8A]/30 hover:border-[#4FD1B8] transform hover:-translate-y-2 transition-all duration-300" data-aos="fade-up" data-aos-delay="160">
                     <div class="h-48 overflow-hidden relative">
                         <div class="swiper printing-swiper h-full">
                             <div class="swiper-wrapper">
@@ -534,9 +604,9 @@
                         </div>
                     </div>
                     <div class="p-6 md:p-8">
-                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F5F9FF]">Letterheads & Envelopes</h3>
-                        <p class="text-[#B0BEC5] leading-relaxed mb-4">Professional letterhead and envelope printing for corporate offices and schools with branded layouts and quality paper finishes.</p>
-                        <ul class="space-y-2 text-sm text-[#B0BEC5]">
+                        <h3 class="text-2xl font-heading font-bold mb-3 text-[#F4F7F5]">Letterheads & Envelopes</h3>
+                        <p class="text-[#C5D0CA] leading-relaxed mb-4">Professional letterhead and envelope printing for corporate offices and schools with branded layouts and quality paper finishes.</p>
+                        <ul class="space-y-2 text-sm text-[#C5D0CA]">
                             <li>Custom letterhead design & print</li>
                             <li>Branded envelopes (all sizes)</li>
                             <li>Bulk office & school orders</li>
@@ -546,7 +616,7 @@
             </div>
 
             <div class="text-center mt-10 relative z-20" data-aos="fade-up">
-                <a href="/services#printing-services" class="inline-block px-8 py-4 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] hover:from-[#1976D2] hover:to-[#29B6F6] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#1E88E5]/50 transform hover:scale-105 transition-all duration-300 btn-lift">
+                <a href="/services#printing-services" class="inline-block px-8 py-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#0F9F8A]/50 transform hover:scale-105 transition-all duration-300 btn-lift">
                     View Printing Services
                 </a>
             </div>
@@ -554,19 +624,19 @@
     </section>
     
     <!-- CTA Section -->
-    <section class="py-20 md:py-32 bg-gradient-to-br from-[#0F1F3A] via-[#0A1A2F] to-[#0F1F3A] border-t border-[#1E88E5]/20 relative overflow-hidden">
-        <div class="absolute inset-0 bg-gradient-to-r from-[#1E88E5]/5 to-[#4FC3F7]/5"></div>
+    <section class="py-20 md:py-32 bg-gradient-to-br from-[#1C2320] via-[#121614] to-[#1C2320] border-t border-[#0F9F8A]/20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0F9F8A]/5 to-[#4FD1B8]/5"></div>
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in relative z-10" data-aos="fade-up">
-            <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6 text-[#F5F9FF]">Ready to Transform Your Business?</h2>
-            <p class="text-lg md:text-xl mb-8 text-[#B0BEC5] max-w-2xl mx-auto font-body">
-                Get in touch with us today and let's discuss how our enterprise solutions can accelerate your digital transformation.
+            <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6 text-[#F4F7F5]">Need Online or Offline ID Software?</h2>
+            <p class="text-lg md:text-xl mb-8 text-[#C5D0CA] max-w-2xl mx-auto font-body">
+                Explore Bulk ID Cards Linking, MSIDBuilder APK, and Photo Crop AI — or talk to us for a custom plan and license.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="/contact" class="px-8 py-4 bg-gradient-to-r from-[#1E88E5] to-[#4FC3F7] hover:from-[#1976D2] hover:to-[#29B6F6] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#1E88E5]/50 transform hover:scale-105 transition-all duration-300">
-                    Contact Us Now
+                <a href="/projects" class="px-8 py-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:shadow-[#0F9F8A]/50 transform hover:scale-105 transition-all duration-300">
+                    View Software Projects
                 </a>
-                <a href="/projects" class="px-8 py-4 bg-[#0A1A2F]/60 backdrop-blur-sm border-2 border-[#1E88E5]/50 hover:border-[#4FC3F7] text-[#F5F9FF] font-semibold rounded-lg hover:shadow-lg hover:shadow-[#1E88E5]/30 transform hover:scale-105 transition-all duration-300">
-                    View Portfolio
+                <a href="/contact" class="px-8 py-4 bg-[#121614]/60 backdrop-blur-sm border-2 border-[#0F9F8A]/50 hover:border-[#4FD1B8] text-[#F4F7F5] font-semibold rounded-lg hover:shadow-lg hover:shadow-[#0F9F8A]/30 transform hover:scale-105 transition-all duration-300">
+                    Contact Us Now
                 </a>
             </div>
         </div>
@@ -597,6 +667,10 @@
         // Initialize navbar components after injection
         if (window.initNavbarComponents) {
             window.initNavbarComponents();
+        }
+        // Ensure New Year offer popup is scheduled on home
+        if (window.initOfferPopup) {
+            window.initOfferPopup();
         }
     </script>
     <script src="js/heroBackground.js"></script>
@@ -649,115 +723,11 @@
         window.addEventListener('load', () => setTimeout(forceInitCounters, 200));
     </script>
     
-    <!-- Loader Script -->
     <script>
-        (function() {
-            const loaderContainer = document.getElementById("loader");
-            const spinnerMount = document.getElementById("loader-spinner");
-            if (!loaderContainer) return;
-            if (!spinnerMount || !window.THREE) return;
-
-            let scene;
-            let camera;
-            let renderer;
-            let logo;
-            let ring;
-            let frameId = null;
-
-            function initSpinner() {
-                scene = new THREE.Scene();
-                camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
-                camera.position.z = 5;
-
-                renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
-                renderer.setPixelRatio(window.devicePixelRatio || 1);
-                renderer.setClearColor(0x000000, 0);
-
-                spinnerMount.innerHTML = "";
-                spinnerMount.appendChild(renderer.domElement);
-
-                const ambient = new THREE.AmbientLight(0xffffff, 0.95);
-                scene.add(ambient);
-
-                const ringGeometry = new THREE.TorusGeometry(1.6, 0.08, 16, 120);
-                const ringMaterial = new THREE.MeshBasicMaterial({
-                    color: 0x4FC3F7,
-                    transparent: true,
-                    opacity: 0.85
-                });
-                ring = new THREE.Mesh(ringGeometry, ringMaterial);
-                ring.rotation.x = Math.PI * 0.35;
-                scene.add(ring);
-
-                const textureLoader = new THREE.TextureLoader();
-                textureLoader.load("imgs/favicon.png", (texture) => {
-                    const logoGeometry = new THREE.PlaneGeometry(2.8, 2.8);
-                    const logoMaterial = new THREE.MeshBasicMaterial({
-                        map: texture,
-                        transparent: true
-                    });
-                    logo = new THREE.Mesh(logoGeometry, logoMaterial);
-                    scene.add(logo);
-                });
-
-                onResize();
-                window.addEventListener("resize", onResize);
-                animate();
-            }
-
-            function onResize() {
-                if (!renderer || !camera) return;
-                const width = spinnerMount.clientWidth || 180;
-                const height = spinnerMount.clientHeight || 180;
-                camera.aspect = width / height;
-                camera.updateProjectionMatrix();
-                renderer.setSize(width, height);
-            }
-
-            function animate() {
-                frameId = requestAnimationFrame(animate);
-                if (ring) {
-                    ring.rotation.z += 0.03;
-                    ring.rotation.x += 0.005;
-                }
-                if (logo) {
-                    logo.rotation.z += 0.005;
-                }
-                renderer.render(scene, camera);
-            }
-
-            function destroySpinner() {
-                if (frameId) {
-                    cancelAnimationFrame(frameId);
-                    frameId = null;
-                }
-                window.removeEventListener("resize", onResize);
-                if (renderer) {
-                    renderer.dispose();
-                }
-            }
-
-            initSpinner();
-
-            // AUTO HIDE LOADER
-            window.addEventListener("load", () => {
-                setTimeout(() => {
-                    loaderContainer.classList.add("hide");
-                    const mainContent = document.getElementById("main-content");
-                    if (mainContent) {
-                        mainContent.classList.add("show");
-                    }
-                    if (window.playHeroReveal) {
-                        window.playHeroReveal();
-                    }
-                    if (window.startHeroTyping) {
-                        setTimeout(window.startHeroTyping, 900);
-                    }
-                    destroySpinner();
-                }, 1800);
-            });
-        })();
+        window.addEventListener("load", () => {
+            if (window.playHeroReveal) window.playHeroReveal();
+            if (window.startHeroTyping) setTimeout(window.startHeroTyping, 700);
+        });
     </script>
-    </div> <!-- End main-content -->
 </body>
 </html>

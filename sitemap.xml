@@ -7,7 +7,7 @@
     <!-- Home Page -->
     <url>
         <loc>https://mstechsolution.in/</loc>
-        <lastmod>2024-01-01</lastmod>
+        <lastmod>2026-03-11</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -15,7 +15,7 @@
     <!-- About Page -->
     <url>
         <loc>https://mstechsolution.in/about</loc>
-        <lastmod>2024-01-01</lastmod>
+        <lastmod>2026-03-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -23,31 +23,31 @@
     <!-- Services Page -->
     <url>
         <loc>https://mstechsolution.in/services</loc>
-        <lastmod>2024-01-01</lastmod>
-        <changefreq>monthly</changefreq>
+        <lastmod>2026-03-11</lastmod>
+        <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
-    
+
     <!-- Projects Page -->
     <url>
         <loc>https://mstechsolution.in/projects</loc>
-        <lastmod>2024-01-01</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+        <lastmod>2026-03-11</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
     </url>
     
     <!-- FAQ Page -->
     <url>
         <loc>https://mstechsolution.in/faq</loc>
-        <lastmod>2024-01-01</lastmod>
+        <lastmod>2026-03-11</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.75</priority>
     </url>
     
     <!-- Contact Page -->
     <url>
         <loc>https://mstechsolution.in/contact</loc>
-        <lastmod>2026-06-10</lastmod>
+        <lastmod>2026-03-11</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -55,17 +55,17 @@
     <!-- Privacy Policy -->
     <url>
         <loc>https://mstechsolution.in/privacy-policy</loc>
-        <lastmod>2026-06-10</lastmod>
+        <lastmod>2026-03-11</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.5</priority>
+        <priority>0.4</priority>
     </url>
 
     <!-- Terms and Conditions -->
     <url>
         <loc>https://mstechsolution.in/terms-and-conditions</loc>
-        <lastmod>2026-06-10</lastmod>
+        <lastmod>2026-03-11</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.5</priority>
+        <priority>0.4</priority>
     </url>
     
 </urlset>

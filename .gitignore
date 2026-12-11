@@ -1,0 +1,4 @@
+# Large binary installers (too big for GitHub; keep locally / host externally)
+downloads/*.exe
+downloads/*.apk
+!downloads/README.txt

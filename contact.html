@@ -149,7 +149,8 @@
                 <!-- Contact Form -->
                 <div class="bg-[#121614]/60 backdrop-blur-sm rounded-2xl p-6 md:p-8 shadow-lg fade-in">
                     <h2 class="text-2xl md:text-3xl font-heading font-bold mb-6 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Request a Quote</h2>
-                    <form id="contact-form" name="contact" method="POST" netlify netlify-honeypot="bot-field" class="space-y-6">
+                    <form id="contact-form" name="contact" method="POST" action="/thank-you" data-netlify="true" data-netlify-honeypot="bot-field" netlify netlify-honeypot="bot-field" class="space-y-6">
+                        <input type="hidden" name="form-name" value="contact">
                         <!-- Netlify Bot Protection (hidden) -->
                         <p class="hidden">
                             <label>Don't fill this out if you're human: <input name="bot-field" /></label>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | MS Tech Solution</title>
+    <meta name="description" content="Thank you for contacting MS Tech Solution. We will reply within 24 hours.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://mstechsolution.in/thank-you" />
+    <link rel="icon" type="image/png" href="imgs/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/shared.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#0F9F8A',
+                        'brand-teal': '#0F9F8A',
+                        'brand-amber': '#E8A54C',
+                        'accent-blue': '#4FD1B8',
+                        'brand-mint': '#4FD1B8',
+                        'dark-navy': '#121614',
+                        'text-white': '#F4F7F5',
+                        'text-gray': '#C5D0CA',
+                    },
+                    fontFamily: {
+                        'heading': ['Inter', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#121614] text-[#F4F7F5] antialiased font-body min-h-screen flex flex-col">
+    <div id="navbar-container"></div>
+
+    <main class="flex-1 flex items-center justify-center px-4 py-24 md:py-32">
+        <div class="max-w-xl w-full text-center bg-[#1C2320]/80 border border-[#0F9F8A]/30 rounded-2xl p-8 md:p-12 shadow-xl">
+            <div class="mx-auto mb-6 w-16 h-16 rounded-full bg-gradient-to-br from-[#0F9F8A] to-[#E8A54C] flex items-center justify-center">
+                <svg class="w-8 h-8 text-[#121614]" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+                </svg>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-heading font-bold mb-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Thank You!</h1>
+            <p class="text-[#C5D0CA] text-base md:text-lg leading-relaxed mb-8">
+                Your message was sent successfully. Our team will reply within 24 hours.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <a href="/" class="px-6 py-3 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] text-white font-semibold rounded-lg">Back to Home</a>
+                <a href="/contact" class="px-6 py-3 border border-[#0F9F8A]/40 text-[#F4F7F5] font-semibold rounded-lg hover:border-[#4FD1B8]">Send Another Message</a>
+            </div>
+            <p class="mt-8 text-sm text-[#C5D0CA]">
+                Urgent? WhatsApp <a href="https://wa.me/919440462222" class="text-[#4FD1B8] hover:underline" target="_blank" rel="noopener noreferrer">94404 62222</a>
+            </p>
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+    <script src="js/components.js"></script>
+    <script>
+        document.getElementById('navbar-container').innerHTML = createNavbar('/contact');
+        document.getElementById('footer-container').innerHTML = createFooter();
+        if (window.initNavbarComponents) window.initNavbarComponents();
+    </script>
+</body>
+</html>

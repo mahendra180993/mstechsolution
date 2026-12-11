@@ -170,47 +170,57 @@ function initFormHandling() {
     if (!contactForm) return;
     
     contactForm.addEventListener('submit', (e) => {
-        // Get form data
+        e.preventDefault();
+
         const formData = new FormData(contactForm);
+        if (!formData.get('form-name')) {
+            formData.set('form-name', contactForm.getAttribute('name') || 'contact');
+        }
+
         const data = {
-            name: formData.get('name'),
-            email: formData.get('email'),
-            phone: formData.get('phone'),
+            name: (formData.get('name') || '').toString().trim(),
+            email: (formData.get('email') || '').toString().trim(),
+            phone: (formData.get('phone') || '').toString().trim(),
             service: formData.get('service'),
-            message: formData.get('message')
+            message: (formData.get('message') || '').toString().trim()
         };
         
-        // Client-side validation
         if (!data.name || !data.email || !data.phone || !data.message) {
-            e.preventDefault();
             showNotification('Please fill in all required fields', 'error');
             return;
         }
         
-        // Email validation
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(data.email)) {
-            e.preventDefault();
             showNotification('Please enter a valid email address', 'error');
             return;
         }
         
-        // Update button state
         const submitButton = contactForm.querySelector('button[type="submit"]');
-        const originalText = submitButton.textContent;
+        const originalText = submitButton ? submitButton.textContent : 'Send Message';
         
-        submitButton.textContent = 'Sending...';
-        submitButton.disabled = true;
-        
-        // Let Netlify handle the form submission
-        // The form will submit normally, and Netlify will process it
-        // After successful submission, Netlify will redirect to a success page
-        // or we can handle it with JavaScript if using AJAX
-        
-        // Show success message (will be shown before redirect if using default Netlify behavior)
-        setTimeout(() => {
-            showNotification('Thank you! We\'ll reply within 24 hours.', 'success');
-        }, 100);
+        if (submitButton) {
+            submitButton.textContent = 'Sending...';
+            submitButton.disabled = true;
+        }
+
+        // AJAX submit to Netlify Forms (avoids clean-URL POST 404 redirects)
+        fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(formData).toString()
+        })
+            .then((res) => {
+                if (!res.ok) throw new Error('Form submit failed');
+                window.location.href = '/thank-you';
+            })
+            .catch(() => {
+                showNotification('Something went wrong. Please try again or WhatsApp 94404 62222.', 'error');
+                if (submitButton) {
+                    submitButton.textContent = originalText;
+                    submitButton.disabled = false;
+                }
+            });
     });
 }
 

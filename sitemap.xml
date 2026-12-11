@@ -52,6 +52,14 @@
         <priority>0.8</priority>
     </url>
 
+    <!-- Thank You (form success) -->
+    <url>
+        <loc>https://mstechsolution.in/thank-you</loc>
+        <lastmod>2026-03-11</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
     <!-- Privacy Policy -->
     <url>
         <loc>https://mstechsolution.in/privacy-policy</loc>

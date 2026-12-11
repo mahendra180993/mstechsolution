@@ -179,6 +179,17 @@
 
     <!-- Navigation -->
     <div id="navbar-container"></div>
+
+    <!-- Hidden Netlify form for deploy-time detection (do not remove) -->
+    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" netlify hidden aria-hidden="true">
+        <input type="hidden" name="form-name" value="contact">
+        <input type="text" name="bot-field">
+        <input type="text" name="name">
+        <input type="email" name="email">
+        <input type="tel" name="phone">
+        <input type="text" name="service">
+        <textarea name="message"></textarea>
+    </form>
     
     <!-- Hero Section -->
     <section id="hero" class="relative w-full min-h-screen flex items-center justify-center bg-gradient-to-br from-[#121614] via-[#1C2320] to-[#121614] pt-20 md:pt-24 pb-16 md:pb-20 overflow-hidden">

@@ -166,22 +166,42 @@ function checkInitialVisibility() {
  */
 function initFormHandling() {
     const contactForm = document.getElementById('contact-form');
-    
-    if (!contactForm) return;
+    if (!contactForm || contactForm.dataset.netlifyBound === '1') return;
+    contactForm.dataset.netlifyBound = '1';
+
+    const successBox = document.getElementById('contact-form-success');
+    const errorBox = document.getElementById('contact-form-error');
+    const againBtn = document.getElementById('contact-form-again');
+
+    const showSuccess = () => {
+        contactForm.classList.add('hidden');
+        if (successBox) successBox.classList.remove('hidden');
+        if (errorBox) {
+            errorBox.classList.add('hidden');
+            errorBox.textContent = '';
+        }
+        showNotification("Thank you! We'll reply within 24 hours.", 'success');
+    };
+
+    if (againBtn) {
+        againBtn.addEventListener('click', () => {
+            contactForm.reset();
+            contactForm.classList.remove('hidden');
+            if (successBox) successBox.classList.add('hidden');
+        });
+    }
     
     contactForm.addEventListener('submit', (e) => {
         e.preventDefault();
+        e.stopPropagation();
 
         const formData = new FormData(contactForm);
-        if (!formData.get('form-name')) {
-            formData.set('form-name', contactForm.getAttribute('name') || 'contact');
-        }
+        formData.set('form-name', 'contact');
 
         const data = {
             name: (formData.get('name') || '').toString().trim(),
             email: (formData.get('email') || '').toString().trim(),
             phone: (formData.get('phone') || '').toString().trim(),
-            service: formData.get('service'),
             message: (formData.get('message') || '').toString().trim()
         };
         
@@ -203,19 +223,35 @@ function initFormHandling() {
             submitButton.textContent = 'Sending...';
             submitButton.disabled = true;
         }
+        if (errorBox) {
+            errorBox.classList.add('hidden');
+            errorBox.textContent = '';
+        }
 
-        // AJAX submit to Netlify Forms (avoids clean-URL POST 404 redirects)
+        // Netlify Forms expects POST to site root with form-name
+        const body = new URLSearchParams(formData).toString();
         fetch('/', {
             method: 'POST',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: new URLSearchParams(formData).toString()
+            body
         })
             .then((res) => {
-                if (!res.ok) throw new Error('Form submit failed');
-                window.location.href = '/thank-you';
+                if (!res.ok) throw new Error('Form submit failed (' + res.status + ')');
+                showSuccess();
             })
             .catch(() => {
-                showNotification('Something went wrong. Please try again or WhatsApp 94404 62222.', 'error');
+                const msg = 'Could not send via form. Opening WhatsApp so you can message us directly.';
+                if (errorBox) {
+                    errorBox.textContent = msg;
+                    errorBox.classList.remove('hidden');
+                }
+                showNotification(msg, 'error');
+                const waText = encodeURIComponent(
+                    `Hi MS Tech Solution,\nName: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nMessage: ${data.message}`
+                );
+                window.open(`https://wa.me/919440462222?text=${waText}`, '_blank', 'noopener,noreferrer');
+            })
+            .finally(() => {
                 if (submitButton) {
                     submitButton.textContent = originalText;
                     submitButton.disabled = false;
@@ -223,6 +259,9 @@ function initFormHandling() {
             });
     });
 }
+
+// Expose for contact page inline fallback
+window.initFormHandling = initFormHandling;
 
 /**
  * Show notification message

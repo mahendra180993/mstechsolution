@@ -107,21 +107,15 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     
-    <!-- Netlify Form Detection - Must be at top level for Netlify to detect -->
-    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
-        <input type="text" name="name" />
-        <input type="email" name="email" />
-        <input type="tel" name="phone" />
-        <select name="service">
-            <option value="website-designing">Website Designing</option>
-            <option value="web-development">Web Development</option>
-            <option value="application-development">Application Development</option>
-            <option value="digital-marketing">Digital Marketing</option>
-            <option value="graphic-design">Graphic Design</option>
-            <option value="bulk-sms">Bulk SMS / WhatsApp / RCS</option>
-        </select>
+    <!-- Netlify Form Detection blueprint (parsed at deploy time — do not remove) -->
+    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" netlify netlify-honeypot="bot-field" style="display:none" aria-hidden="true">
+        <input type="hidden" name="form-name" value="contact">
+        <input type="text" name="bot-field">
+        <input type="text" name="name">
+        <input type="email" name="email">
+        <input type="tel" name="phone">
+        <input type="text" name="service">
         <textarea name="message"></textarea>
-        <input type="text" name="bot-field" />
     </form>
     
     <!-- Navigation -->
@@ -149,30 +143,37 @@
                 <!-- Contact Form -->
                 <div class="bg-[#121614]/60 backdrop-blur-sm rounded-2xl p-6 md:p-8 shadow-lg fade-in">
                     <h2 class="text-2xl md:text-3xl font-heading font-bold mb-6 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] bg-clip-text text-transparent">Request a Quote</h2>
-                    <form id="contact-form" name="contact" method="POST" action="/thank-you" data-netlify="true" data-netlify-honeypot="bot-field" netlify netlify-honeypot="bot-field" class="space-y-6">
+                    <div id="contact-form-success" class="hidden text-center py-10">
+                        <div class="mx-auto mb-4 w-14 h-14 rounded-full bg-gradient-to-br from-[#0F9F8A] to-[#E8A54C] flex items-center justify-center">
+                            <svg class="w-7 h-7 text-[#121614]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold text-[#F4F7F5] mb-2">Message sent</h3>
+                        <p class="text-[#C5D0CA] mb-6">Thank you! We’ll reply within 24 hours.</p>
+                        <button type="button" id="contact-form-again" class="px-5 py-2.5 border border-[#0F9F8A]/40 rounded-lg text-[#F4F7F5] hover:border-[#4FD1B8]">Send another message</button>
+                    </div>
+                    <form id="contact-form" name="contact" method="POST" action="/" data-netlify="true" data-netlify-honeypot="bot-field" netlify class="space-y-6">
                         <input type="hidden" name="form-name" value="contact">
-                        <!-- Netlify Bot Protection (hidden) -->
-                        <p class="hidden">
-                            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                        <p class="hidden" aria-hidden="true">
+                            <label>Don’t fill this out if you’re human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
                         </p>
                         <div>
                             <label for="name" class="block text-sm font-medium text-[#C5D0CA] mb-2">Name *</label>
-                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#F2D08A] focus:border-transparent transition-all text-sm md:text-base">
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#0F9F8A] focus:border-transparent transition-all text-sm md:text-base">
                         </div>
                         
                         <div>
                             <label for="email" class="block text-sm font-medium text-[#C5D0CA] mb-2">Email *</label>
-                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#F2D08A] focus:border-transparent transition-all text-sm md:text-base">
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#0F9F8A] focus:border-transparent transition-all text-sm md:text-base">
                         </div>
                         
                         <div>
                             <label for="phone" class="block text-sm font-medium text-[#C5D0CA] mb-2">Phone *</label>
-                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#F2D08A] focus:border-transparent transition-all text-sm md:text-base">
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#0F9F8A] focus:border-transparent transition-all text-sm md:text-base">
                         </div>
                         
                         <div>
                             <label for="service" class="block text-sm font-medium text-[#C5D0CA] mb-2">Service Interested In</label>
-                            <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#F2D08A] focus:border-transparent transition-all text-sm md:text-base">
+                            <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#0F9F8A] focus:border-transparent transition-all text-sm md:text-base">
                                 <option value="">Select a service</option>
                                 <option value="website-designing">Website Designing</option>
                                 <option value="web-development">Web Development</option>
@@ -180,17 +181,22 @@
                                 <option value="digital-marketing">Digital Marketing</option>
                                 <option value="graphic-design">Graphic Design</option>
                                 <option value="bulk-sms">Bulk SMS / WhatsApp / RCS</option>
+                                <option value="bulk-id-software">Bulk ID Cards Linking Software</option>
+                                <option value="msidbuilder">MSIDBuilder (Android)</option>
+                                <option value="photo-crop-ai">MS Bulk Photo Crop AI</option>
+                                <option value="printing">Corporate &amp; School Printing</option>
                             </select>
                         </div>
                         
                         <div>
                             <label for="message" class="block text-sm font-medium text-[#C5D0CA] mb-2">Message *</label>
-                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#F2D08A] focus:border-transparent transition-all resize-none text-sm md:text-base"></textarea>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-lg border border-[#0F9F8A]/30 bg-[#121614]/60 backdrop-blur-sm text-[#F4F7F5] focus:ring-2 focus:ring-[#0F9F8A] focus:border-transparent transition-all resize-none text-sm md:text-base"></textarea>
                         </div>
                         
                         <button type="submit" class="w-full px-8 py-4 bg-gradient-to-r from-[#0F9F8A] to-[#E8A54C] hover:from-[#0C8573] hover:to-[#D4922A] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 text-sm md:text-base">
                             Send Message
                         </button>
+                        <p id="contact-form-error" class="hidden text-sm text-red-400 text-center"></p>
                     </form>
                 </div>
                 
@@ -309,6 +315,12 @@
     </script>
     <script src="js/heroBackground.js"></script>
     <script src="js/main.js"></script>
+    <script>
+        // Ensure contact form handler is bound even if earlier init skipped it
+        if (typeof window.initFormHandling === 'function') {
+            window.initFormHandling();
+        }
+    </script>
     <div id="toast-host" class="toast-host"></div>
     <div id="gallery-modal" class="gallery-modal hidden">
         <button id="gallery-modal-close" class="gallery-close" aria-label="Close">✕</button>
